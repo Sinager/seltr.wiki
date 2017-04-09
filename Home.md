@@ -21,3 +21,5 @@ seltr.pl must be followed by the follwing mandatory parameters:
 Feeding from GQRX UDP stream:  
 > nc -l -u -p 7355 | sox -t raw -esigned-integer -b 16 -r 48000 - -esigned-integer -b 16 -r 22050 -t raw - | ./multimon-ng/build/multimon-ng -t raw -a CCIR - | ./seltr/seltr.pl CCIR 5 /home/johndoe/seltr/database it_vf  
 
+Feeding from RTL_FM:  
+> rtl_fm -f 74062500 -M fm -p -40 -g 25 -s 22050 -l 50 - | ./multimon-ng -t raw -a CCIR - | ./seltr/seltr.pl CCIR 5 /home/johndoe/seltr/database it_vf

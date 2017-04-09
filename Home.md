@@ -2,7 +2,7 @@ SELTR is a small utility meant as a companion to the MULTIMON/[MULTIMON-NG](http
 
 **Prerequisites**  
 Application is written in Perl, which is normally included as a standard in Linux distributions.
-In addition, DBI::CSV modules will be needed: they can normally be downloaded from your distribution package manager or from CPAN.
+In addition, [DBD::CSV](http://search.cpan.org/~hmbrand/DBD-CSV-0.49/lib/DBD/CSV.pm) modules will be needed: they can normally be downloaded from your distribution package manager or from CPAN.
 
 Lookup tables must be built according to the following format: semicolumn separated fields, ID/unit pairs.
 First row must contain headers.  

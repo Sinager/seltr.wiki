@@ -11,7 +11,7 @@ _010E1;AGRIGENTO COM.PROV.;_
 _020E1;ALESSANDRIA COM.PROV.;_  
 
 
-**Usage examples**  
+**Usage**  
 seltr.pl must be followed by the follwing mandatory parameters:  
 * encoding (es. CCIR): will help discriminate strings in case more then one decoder is enables in MULTIMON;
 * number of characters to look for (es. 5): minimum number of chars to trigger a db search. Helps cutting noise when selcals have a fixed length;
